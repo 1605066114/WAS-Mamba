@@ -12,7 +12,7 @@ from torchvision import transforms
 
 from datasets.dataset import RandomGenerator
 from engine_synapse import *
-from models import WASMamba
+from WASMamba import WASMamba
 
 import sys
 # "0, 1, 2, 3"
